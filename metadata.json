@@ -1,0 +1,6 @@
+{
+  "name": "Koko",
+  "description": "Learn. Grow. Achieve. An AI-powered inclusive learning platform designed for deaf and hard-of-hearing students with Smart Reader, Notes Maker, AI Tutor, Visual Learning, Indian Sign Language support, Quizzes, and Progress Tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
